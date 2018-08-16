@@ -1,1 +1,0 @@
-![Platform State Machine](https://i.imgur.com/daIDXnO.png)
