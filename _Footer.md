@@ -1,0 +1,1 @@
+The Platform Template is a MIT project made by Pigdev Studio :pig: consider supporting me on [Itch.io](https://pigdev.itch.io/platform-template) or [Patreon](https://www.patreon.com/pigdev)
