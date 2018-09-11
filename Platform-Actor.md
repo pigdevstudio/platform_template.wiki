@@ -58,7 +58,7 @@ The actor's movement velocity, used in `KinematicBody2D.move_and_slide()` as the
 
 #### `StateMachine` state_machine
 
-The state_machine responsible for handling the `state` the actor shall be in moment.
+The state_machine responsible for handling the `state` the actor shall be at the moment.
 
 ### Constants
 
