@@ -76,7 +76,7 @@ The speed in which the actor can be considered as idling on a slope, i.e. not mo
 
 #### `float` SLOPE_MAX_DEGREE
 
-The angles in **degrees** that the actor can start consider a slope as a wall, i.e. `is_on_wall` becomes `true`. See [KinematicBody2D.move_and_slide](http://docs.godotengine.org/en/latest/classes/class_kinematicbody2d.html?#class-kinematicbody2d-move-and-slide) for more.
+The angle in **degrees** that the actor can start consider a slope as a wall, i.e. `is_on_wall` becomes `true`. See [KinematicBody2D.move_and_slide](http://docs.godotengine.org/en/latest/classes/class_kinematicbody2d.html?#class-kinematicbody2d-move-and-slide) for more.
 
 #### `float` FALL_THRESHOLD
 
